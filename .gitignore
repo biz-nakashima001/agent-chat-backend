@@ -28,3 +28,6 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+
+# AIエージェント作業領域
+workspace/

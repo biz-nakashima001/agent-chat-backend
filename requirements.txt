@@ -2,3 +2,4 @@ langgraph==1.2.24
 langchain-ollama==1.2.0
 langgraph-cli[inmem]==0.4.44
 python-dotenv==1.2.4
+deepagents==0.7.43
